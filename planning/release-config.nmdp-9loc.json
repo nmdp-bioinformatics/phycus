@@ -1,0 +1,30 @@
+{
+  "release_id": "nmdp-us-hla-9loc-untrimmed",
+  "glob": "*.freqs.gz",
+  "columns": {
+    "haplotype": "Haplo",
+    "frequency": "Freq",
+    "count": "Count"
+  },
+  "loci": [
+    "A",
+    "C",
+    "B",
+    [
+      "DRB3",
+      "DRB4",
+      "DRB5",
+      "DRBX"
+    ],
+    "DRB1",
+    "DQA1",
+    "DQB1",
+    "DPA1",
+    "DPB1"
+  ],
+  "expected_fields": 2,
+  "separator": "~",
+  "null_alleles": [
+    "DRBX*NNNN"
+  ]
+}

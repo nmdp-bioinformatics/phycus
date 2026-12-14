@@ -154,3 +154,7 @@ The first upload attempt hit a fixed 60 s timeout on the 47 MB AAFA file, althou
 The record was published on production Zenodo: record 25205224, version DOI 10.5281/zenodo.25205224, concept DOI 10.5281/zenodo.25205223, https://zenodo.org/records/25205224. The approval fingerprint equalled the one shown at review, so the files and metadata were exactly those reviewed. Anonymous downloads of `ALANAM.freqs.gz` and `README.md` match the local files.
 
 The community inclusion request for `sip` is `submitted` and not yet accepted. The record is public but not listed in the community, so this release is not complete. Accepting it needs the user's separate approval. File URLs for the HFX files are `https://zenodo.org/api/records/25205224/files/<name>/content` (version-specific).
+
+## Community acceptance (2026-12-14)
+
+`sip` accepted the inclusion request. `hfx-zenodo community-status --require-complete` reports `complete: true` and the record appears in the public `sip` listing. The release manifest (record id, version and concept DOI, 33 file URLs with MD5 and SHA-256, all matching the local files) was written with `hfx-zenodo manifest`. Milestone 4 is complete. The manifest is public information and will be added to the repository with the HFX files in Milestone 5.

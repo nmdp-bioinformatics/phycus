@@ -69,7 +69,7 @@
     "allele_notes": [
       "Position 4 holds the DRB3, DRB4 or DRB5 allele of the haplotype.",
       "`DRBX*NNNN` at position 4 stands for a haplotype with no DRB3, DRB4 or DRB5 allele.",
-      "Frequencies are stored as written by the estimation software, with no rounding. The smallest are about 1e-45."
+      "Frequencies are given exactly as they appear in the source files, with no rounding. The smallest are about 1e-45."
     ],
     "facts": {
       "Species": "Homo sapiens",

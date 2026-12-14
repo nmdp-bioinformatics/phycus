@@ -1,0 +1,27 @@
+population_code,population_name,broad_population_code,population_level,cohort_size,country,source_table
+AAFA,African American,AFA,detailed,675301,US,1
+AFB,African,AFA,detailed,64294,US,1
+AINDI,South Asian,API,detailed,344231,US,1
+AISC,Native South or Central American,NAM,detailed,10304,US,1
+ALANAM,Native Alaskan,NAM,detailed,5025,US,1
+AMIND,Native North American,NAM,detailed,51968,US,1
+CARB,Black Caribbean,AFA,detailed,60960,US,1
+CARHIS,Hispanic Caribbean,HIS,detailed,170075,US,1
+CARIBI,Native Caribbean,NAM,detailed,36551,US,1
+EURCAU,White European,CAU,detailed,3054512,US,1
+FILII,Filipino,API,detailed,93484,US,1
+HAWI,Hawaiian or Pacific Islander,API,detailed,21051,US,1
+JAPI,Japanese,API,detailed,36257,US,1
+KORI,Korean,API,detailed,125879,US,1
+MENAFC,Middle Eastern or North African,CAU,detailed,179594,US,1
+MSWHIS,Mexican,HIS,detailed,431605,US,1
+NCHI,Chinese,API,detailed,184972,US,1
+SCAHIS,Hispanic South or Central American,HIS,detailed,249848,US,1
+SCAMB,Black South or Central American,AFA,detailed,7546,US,1
+SCSEAI,Southeast Asian,API,detailed,56185,US,1
+VIET,Vietnamese,API,detailed,84040,US,1
+AFA,Black,AFA,broad,910227,US,2
+API,Asian or Pacific Islander,API,broad,1060005,US,2
+CAU,White,CAU,broad,6145749,US,2
+HIS,Hispanic,HIS,broad,1439993,US,2
+NAM,Native American,NAM,broad,115108,US,2

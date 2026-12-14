@@ -148,3 +148,9 @@ Files: `release-prep.nmdp-9loc.json` (release text and QC settings for `hfx-prep
 With the user's approval, a private draft of the untrimmed release was created on production Zenodo and the 33 files were uploaded: deposition 25205224, reserved DOI 10.5281/zenodo.25205224, community `sip`. `hfx-zenodo review` reported that the draft matches the local release (checksums, sizes and metadata). The draft is `unsubmitted`: not public, no DOI minted. Publishing and community acceptance still need the user's separate approvals.
 
 The first upload attempt hit a fixed 60 s timeout on the 47 MB AAFA file, although Zenodo finished the upload. The tool now scales upload timeouts with file size (hfx-tools PR #11). If any file in the release directory changes, re-run `upload` and `review` and approve the new fingerprint. The release contact email was added to the README at the user's request.
+
+## Published (2026-12-14, with the user's approval)
+
+The record was published on production Zenodo: record 25205224, version DOI 10.5281/zenodo.25205224, concept DOI 10.5281/zenodo.25205223, https://zenodo.org/records/25205224. The approval fingerprint equalled the one shown at review, so the files and metadata were exactly those reviewed. Anonymous downloads of `ALANAM.freqs.gz` and `README.md` match the local files.
+
+The community inclusion request for `sip` is `submitted` and not yet accepted. The record is public but not listed in the community, so this release is not complete. Accepting it needs the user's separate approval. File URLs for the HFX files are `https://zenodo.org/api/records/25205224/files/<name>/content` (version-specific).

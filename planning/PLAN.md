@@ -75,3 +75,25 @@ None of the three is the untrimmed gzipped CSV set. They are trimmed or spreadsh
 | 10 Production | all | needs your approval before any upload or publish |
 
 Approval gates (not crossed yet): uploading real data, publishing a production Zenodo record, license decision, merging upstream PRs.
+
+## Zenodo community (Milestone 4 input, 2026-12-14)
+
+Public API lookup found three candidate communities. The user must pick one; the slug is configuration, not code.
+
+| Slug | UUID | Title | Type | Created (UTC) |
+|---|---|---|---|---|
+| `immunomath` | `f1058f69-e615-48c0-bdf2-5351de6cedbd` | "Society for Immune Polymoriphism" (sic) | none | 2026-12-14 15:12 |
+| `sip` | `5e36a46f-682c-4a37-bef9-e8104c9be3c9` | Society for Immune Polymorphism | organization | 2026-08-24 |
+| `phycus` | `1b7bc4f2-581f-4521-b8d8-fc7db25bcedb` | PHYCUS | project | 2026-04-21 |
+
+All three are public, with `record_submission_policy: open` (any Zenodo user may submit), `review_policy: closed` (a curator must accept every submission) and `member_policy: closed`. None has records yet. Ownership and permissions are not visible without an authenticated token.
+
+Requirements recorded from the user:
+
+- Use an existing community. Never create one. The slug (and optionally UUID) is configurable, and the pipeline may also run with no community.
+- Datasets are Zenodo dataset records, independent of GitHub software releases.
+- A record counts as published only after community acceptance and publication are verified.
+- NMDP and the paper authors stay as producers and creators. SIP is the curator.
+- Contributors use their own Zenodo accounts and token. No dependence on the `immunomath` account anywhere in the generic tools.
+- Explicit user approval is required before production publication, including any community acceptance that publishes automatically.
+- PHYCUS site links to the SIP community. Contributor docs explain submission to it. Evaluate the same link and instructions for the `hfx` and `hfx-tools` READMEs.

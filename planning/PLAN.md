@@ -99,3 +99,18 @@ Requirements recorded from the user:
 - Contributors use their own Zenodo accounts and token. No dependence on the `immunomath` account anywhere in the generic tools.
 - Explicit user approval is required before production publication, including any community acceptance that publishes automatically.
 - PHYCUS site links to the SIP community. Contributor docs explain submission to it. Evaluate the same link and instructions for the `hfx` and `hfx-tools` READMEs.
+
+### Zenodo authentication check (2026-12-14, read-only requests)
+
+`ZENODO_TOKEN` is supplied through the environment (from the macOS Keychain) and sent only in the `Authorization: Bearer` header. It is never logged, put in URLs, or committed.
+
+| Request (GET, production `https://zenodo.org/api`) | Result |
+|---|---|
+| `/deposit/depositions?size=1` | 200, the account has no depositions |
+| `/user/records?size=1` | 200, 0 records |
+| `/communities/sip` | 200, UUID matches `5e36a46f-682c-4a37-bef9-e8104c9be3c9` |
+| `/user/communities` | 200, lists `sip`, so the account is a member |
+| `/communities/sip/members` and `/members/public` | 400 validation error (request parameters not worked out) |
+| `/communities/sip/requests?size=1` | 403 permission denied |
+
+Not yet verified: the token's scopes (whether it includes `deposit:write` and `deposit:actions`; this cannot be tested without a write) and the account's role in `sip`. The community links include `rename`, `invitations` and `settings_html`, which suggests an elevated role, but the 403 on `requests` means curation through this token is unconfirmed. Treat both as open until checked on the Zenodo sandbox or with the community owner.

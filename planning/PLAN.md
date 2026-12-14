@@ -78,7 +78,9 @@ Approval gates (not crossed yet): uploading real data, publishing a production Z
 
 ## Zenodo community (Milestone 4 input, 2026-12-14)
 
-Public API lookup found three candidate communities. The user must pick one; the slug is configuration, not code.
+Public API lookup found three candidate communities. The slug is configuration, not code.
+
+**Decision (user, 2026-12-14): use `immunomath`** (`https://zenodo.org/communities/immunomath/`, UUID `f1058f69-e615-48c0-bdf2-5351de6cedbd`). The user created it on 2026-12-14. Its title still has a typo ("Polymoriphism") and it has no description. The `sip` and `phycus` communities also exist and overlap in purpose.
 
 | Slug | UUID | Title | Type | Created (UTC) |
 |---|---|---|---|---|

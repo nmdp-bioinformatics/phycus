@@ -114,3 +114,5 @@ Requirements recorded from the user:
 | `/communities/sip/requests?size=1` | 403 permission denied |
 
 Not yet verified: the token's scopes (whether it includes `deposit:write` and `deposit:actions`; this cannot be tested without a write) and the account's role in `sip`. The community links include `rename`, `invitations` and `settings_html`, which suggests an elevated role, but the 403 on `requests` means curation through this token is unconfirmed. Treat both as open until checked on the Zenodo sandbox or with the community owner.
+
+Sandbox (`https://sandbox.zenodo.org/api`), read-only check, 2026-12-14: `/deposit/depositions`, `/user/records` and `/user/communities` all return 200. The account has no depositions, records or communities. The sandbox has no `sip` community, so community submission can only be tested there if a sandbox community is created by hand. Write scopes are still untested until the first sandbox draft.

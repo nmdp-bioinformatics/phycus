@@ -55,7 +55,7 @@ None of the three is the untrimmed gzipped CSV set. They are trimmed or spreadsh
 - Whether `Count` (an estimated, fractional haplotype count) should be dropped from the HFX view, kept only in the original file, or described in the data dictionary.
 - Nomenclature version. Existing bundles say IPD-IMGT/HLA 3.57.0 but I have not verified this against study documentation.
 - Resolution: existing bundles use `g` for all loci. The paper says ARD-reduced via py-ard, so confirm `g` vs `ARD`-equivalent labelling.
-- Cohort sizes for the 5 broad groups (the earlier script lists only the 21 detailed populations plus a separate broad table).
+- PENDING (user will take counts from the paper, 2026-12-14): cohort sizes for the 5 broad groups (the earlier script lists only the 21 detailed populations plus a separate broad table).
 - Creators, affiliations, ORCIDs, release date and version, and abstract text for the Zenodo record.
 - Zenodo community (none exists on the three records) and whether this should be a new record or a new version of 17966993.
 - Producer identity and email to publish in HFX (existing bundles name an individual).

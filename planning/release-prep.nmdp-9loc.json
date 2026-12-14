@@ -1,0 +1,83 @@
+{
+  "release_id": "nmdp-us-hla-9loc-untrimmed",
+  "source_glob": "*.freqs.gz",
+  "drop_columns": [
+    "Count"
+  ],
+  "populations_csv": "populations.csv",
+  "qc": {
+    "columns": {
+      "haplotype": "Haplo",
+      "frequency": "Freq"
+    },
+    "loci": [
+      "A",
+      "C",
+      "B",
+      [
+        "DRB3",
+        "DRB4",
+        "DRB5",
+        "DRBX"
+      ],
+      "DRB1",
+      "DQA1",
+      "DQB1",
+      "DPA1",
+      "DPB1"
+    ],
+    "expected_fields": 2,
+    "null_alleles": [
+      "DRBX*NNNN"
+    ],
+    "separator": "~"
+  },
+  "document": {
+    "title": "Classical HLA Allele and Haplotype Frequency Estimates in US Populations: Untrimmed Nine-Locus Haplotype Frequencies",
+    "summary": "Complete (untrimmed) nine-locus HLA haplotype frequency estimates for 26 US populations, estimated from NMDP registry volunteer donors. There is one gzip-compressed CSV file per population. Every estimated haplotype is included. These are the full estimates behind the trimmed spreadsheet release 10.5281/zenodo.17966993 and the paper Gragert et al., Hum Immunol 2026;87(8):111792 (doi:10.1016/j.humimm.2026.111792).",
+    "sections": [
+      {
+        "heading": "About the data",
+        "text": "The populations are groups of volunteer donors in the NMDP (National Marrow Donor Program) registry, defined by self-identified race and ethnicity. Twenty-one are detailed populations and five are broad groups (AFA, API, CAU, HIS, NAM) that overlap the detailed ones. The cohort size of each population is given under Files. Frequencies are estimates, not observed counts."
+      },
+      {
+        "heading": "Estimation method",
+        "text": "- Expectation-maximization with partition-ligation for nine-locus haplotype estimation.\n- Phase and allele-level ambiguity are resolved together from mixed-resolution genotyping.\n- Genotypes were reduced to antigen recognition domain (ARD) equivalence using py-ard (https://py-ard.org).\n- HLA-DRB3, DRB4 and DRB5 are combined into one position that accounts for known DRB1 associations."
+      },
+      {
+        "heading": "Nomenclature",
+        "text": "IPD-IMGT/HLA release 3.57.0. HFX resolution code: `g` for all loci."
+      },
+      {
+        "heading": "License and ownership",
+        "text": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0), https://creativecommons.org/licenses/by-nc-nd/4.0/. Title to and ownership of the data, including all copyrights and proprietary rights, remain with NMDP."
+      },
+      {
+        "heading": "Related resources",
+        "text": "- Paper: Gragert L, et al. Hum Immunol 2026;87(8):111792, https://doi.org/10.1016/j.humimm.2026.111792\n- Trimmed spreadsheet release: https://doi.org/10.5281/zenodo.17966993\n- HFX (Haplotype Frequency Exchange) specification: https://github.com/societyforimmunepolymorphism/hfx\n- HFX tools: https://github.com/societyforimmunepolymorphism/hfx-tools\n- PHYCUS catalog: https://nmdp-bioinformatics.github.io/phycus/"
+      },
+      {
+        "heading": "How to cite",
+        "text": "Cite the paper above and this record (use the DOI Zenodo shows for this version)."
+      }
+    ],
+    "columns": {
+      "Haplo": "Haplotype: nine alleles joined by `~`, in the locus order below.",
+      "Freq": "Estimated frequency of the haplotype in the population. The values in one file sum to 1."
+    },
+    "haplotype_format": "Each haplotype lists one allele per position, joined by `~`, for example `A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01`. Alleles use IPD-IMGT/HLA two-field names.",
+    "allele_notes": [
+      "Position 4 holds the DRB3, DRB4 or DRB5 allele of the haplotype.",
+      "`DRBX*NNNN` at position 4 stands for a haplotype with no DRB3, DRB4 or DRB5 allele.",
+      "Frequencies are stored as written by the estimation software, with no rounding. The smallest are about 1e-45."
+    ],
+    "facts": {
+      "Species": "Homo sapiens",
+      "Country": "US",
+      "Populations": "26",
+      "Loci per haplotype": "9 positions (11 loci, DRB3/4/5 share one position)",
+      "Nomenclature": "IPD-IMGT/HLA 3.57.0",
+      "License": "CC BY-NC-ND 4.0"
+    }
+  }
+}

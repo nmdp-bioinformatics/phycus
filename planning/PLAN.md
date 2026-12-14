@@ -131,3 +131,14 @@ Tested the whole workflow on sandbox.zenodo.org with synthetic files and the com
 - Tool: `hfx-zenodo` (hfx-tools PR #11), docs in `docs/zenodo-publishing.md`.
 
 Still to do before a production release: README and data dictionary files for the record, the `Count` column decision, creators and ORCIDs, new record versus new version of 17966993, and your approval of the reviewed fingerprint.
+
+## Decisions from the user (2026-12-14)
+
+1. Role in the `sip` community: owner (account `martinmaiers`). The `sip` account is also an owner. Accepting the community request through the API may be tried, but only after a separate approval.
+2. README and data dictionary: draft all of it (A). The full file list is in `zenodo-release.nmdp-9loc.json`. A `provenance.csv` was added to record how each released file relates to its source.
+3. The `Count` column is removed from the released CSV files. The new files keep the `Haplo` and `Freq` text exactly as written, with the same row order and line endings. Each file is read back and compared with its source row by row. The source files are not modified. HFX needs only `Haplo` and `Freq`, so the HFX header mapping is unchanged.
+4. Creators: the seven on record 17966993, in that order, with the user's ORCID 0000-0002-0198-2064. No affiliations were supplied, so none are set. Record 17966993 is the one cited in the paper. The other trimmed record is not referenced anywhere.
+5. The untrimmed data are a separate Zenodo record.
+6. Stop for the user's review before even the private draft upload. The user is the only reviewer for now.
+
+Files: `release-prep.nmdp-9loc.json` (release text and QC settings for `hfx-prepare-release`) and `zenodo-release.nmdp-9loc.json` (record metadata for `hfx-zenodo`). Neither contains credentials or local paths.

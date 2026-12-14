@@ -1,0 +1,91 @@
+{
+  "release_id": "nmdp-us-hla-9loc-untrimmed",
+  "community": "sip",
+  "metadata": {
+    "title": "Classical HLA Allele and Haplotype Frequency Estimates in US Populations: Untrimmed Nine-Locus Haplotype Frequencies",
+    "description": "<p>Complete (untrimmed) nine-locus HLA haplotype frequency estimates for 26 US populations, estimated from NMDP registry volunteer donors. One gzip-compressed CSV file per population; every estimated haplotype is included, with no trimming, rounding or renormalisation.</p><p>Estimated by expectation-maximization with partition-ligation, using IPD-IMGT/HLA 3.57.0. See <code>README.md</code> and <code>data-dictionary.md</code> in this record, and the paper: Gragert et al., Hum Immunol 2026;87(8):111792, doi:10.1016/j.humimm.2026.111792.</p><p>The data are described in the HFX (Haplotype Frequency Exchange) format and indexed in the PHYCUS catalog: https://nmdp-bioinformatics.github.io/phycus/</p>",
+    "version": "1.0.0",
+    "license": "cc-by-nc-nd-4.0",
+    "creators": [
+      {
+        "name": "Gragert, Loren"
+      },
+      {
+        "name": "Madbouly, Abeer"
+      },
+      {
+        "name": "Bashyal, Pradeep",
+        "orcid": "0009-0002-0889-2368"
+      },
+      {
+        "name": "Wadsworth, Kim"
+      },
+      {
+        "name": "Kempenich, Jane"
+      },
+      {
+        "name": "Bolon, Yung-Tsi"
+      },
+      {
+        "name": "Maiers, Martin",
+        "orcid": "0000-0002-0198-2064"
+      }
+    ],
+    "keywords": [
+      "HLA",
+      "haplotype frequency",
+      "allele frequency",
+      "population genetics",
+      "immunogenetics",
+      "NMDP",
+      "HFX"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1016/j.humimm.2026.111792",
+        "relation": "isSupplementTo",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.17966993",
+        "relation": "isSourceOf",
+        "scheme": "doi"
+      }
+    ]
+  },
+  "files": [
+    "AAFA.freqs.gz",
+    "AFA.freqs.gz",
+    "AFB.freqs.gz",
+    "AINDI.freqs.gz",
+    "AISC.freqs.gz",
+    "ALANAM.freqs.gz",
+    "AMIND.freqs.gz",
+    "API.freqs.gz",
+    "CARB.freqs.gz",
+    "CARHIS.freqs.gz",
+    "CARIBI.freqs.gz",
+    "CAU.freqs.gz",
+    "EURCAU.freqs.gz",
+    "FILII.freqs.gz",
+    "HAWI.freqs.gz",
+    "HIS.freqs.gz",
+    "JAPI.freqs.gz",
+    "KORI.freqs.gz",
+    "MENAFC.freqs.gz",
+    "MSWHIS.freqs.gz",
+    "NAM.freqs.gz",
+    "NCHI.freqs.gz",
+    "SCAHIS.freqs.gz",
+    "SCAMB.freqs.gz",
+    "SCSEAI.freqs.gz",
+    "VIET.freqs.gz",
+    "README.md",
+    "data-dictionary.md",
+    "inventory.csv",
+    "inventory.json",
+    "qc-summary.csv",
+    "provenance.csv",
+    "SHA256SUMS"
+  ]
+}

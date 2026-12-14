@@ -1,0 +1,506 @@
+{
+  "inventory_version": 1,
+  "status": "milestone-0-preliminary; full QC is Milestone 3",
+  "source_dir": "<local-9loc-directory>",
+  "bases": {
+    "phycus": "e34a714",
+    "hfx": "a434a21",
+    "hfx_tools": "0462e8f (feature/reduce-loci)"
+  },
+  "files": [
+    {
+      "file": "AAFA.freqs.gz",
+      "population_code": "AAFA",
+      "bytes": 67840552,
+      "sha256": "c7ca25536018b45b661ccb8d1caa432af1dcd67e86bb161a409c1dfd0c483324",
+      "md5": "408a7f919f21e7a53b0ad76b1b866d98",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 2995175,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*30:01~C*17:01~B*42:01~DRB3*01:01~DRB1*03:02~DQA1*04:01~DQB1*04:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.0000002603951879,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.011295800225734598,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "AFA.freqs.gz",
+      "population_code": "AFA",
+      "bytes": 83560753,
+      "sha256": "3da163a07b59691ff1edfe9acbafc661f2d3901a60a002aa2c29b1200dc77273",
+      "md5": "b79c5a2dc3600faf346208e3c9729431",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 3915357,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*30:01~C*17:01~B*42:01~DRB3*01:01~DRB1*03:02~DQA1*04:01~DQB1*04:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.000000236422405,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.010825764900104487,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "AFB.freqs.gz",
+      "population_code": "AFB",
+      "bytes": 17633711,
+      "sha256": "dc37e80762746e8155055c755ecb7bbf5c33bae64eb5f27acaea9978cb05f702",
+      "md5": "607c0e8236440f037324ddb79ce572eb",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 851309,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*30:01~C*17:01~B*42:01~DRB3*01:01~DRB1*03:02~DQA1*04:01~DQB1*04:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.0000000616536269,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.010869969919411016,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "AINDI.freqs.gz",
+      "population_code": "AINDI",
+      "bytes": 33969556,
+      "sha256": "969bfe8bd2857bf9d0ebf9b0a2f3b8deb6d7f274f4bf3c0205f2797b870195c8",
+      "md5": "e730ee8f226c54f002d049e872acfd30",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 1715154,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*33:03~C*07:01~B*44:03~DRB4*01:01~DRB1*07:01~DQA1*02:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000002198356823,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.015511195862844548,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "AISC.freqs.gz",
+      "population_code": "AISC",
+      "bytes": 1830314,
+      "sha256": "c3305608f0547f14ce3ef3e10518379b683f779004d6f4614d2862f2cb7679fe",
+      "md5": "9f4406655a3cca9b4f00352352f0f415",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 97386,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000000235356996,
+      "freq_min": 5.605193857299268e-45,
+      "freq_max": 0.02202396664619985,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "ALANAM.freqs.gz",
+      "population_code": "ALANAM",
+      "bytes": 407200,
+      "sha256": "3d8626d988c5ac9fc4a5b443c9ca6f3ac2a4ff8849ffbd5d9ef7a6088af3232e",
+      "md5": "fb59fa5630b2d8f62f20cbf8d642050f",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 25208,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000000174082335,
+      "freq_min": 1.1210387714598537e-44,
+      "freq_max": 0.021625851545936308,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "AMIND.freqs.gz",
+      "population_code": "AMIND",
+      "bytes": 7840304,
+      "sha256": "33dcbe8b59dcbd87dc6d755158c66b758935930ad21f3432d616ad289d606b4d",
+      "md5": "2cd88f641070db4dc0954577701202a6",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 385168,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.000000084996032,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.02213172779963316,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "API.freqs.gz",
+      "population_code": "API",
+      "bytes": 83158447,
+      "sha256": "b613f5af41e6f1ee96a84b8188899ab18816bea640302da114783065d01be6ac",
+      "md5": "52ee298c707973af1503a02bfaf5f6bb",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 4263252,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*33:03~C*03:02~B*58:01~DRB3*02:02~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.000000184166789,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.014969501764235,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "CARB.freqs.gz",
+      "population_code": "CARB",
+      "bytes": 14731324,
+      "sha256": "fe9024fc4a545bf9652de25cb2b62b22178dd964733f4ed0c2baa0ec0250fa50",
+      "md5": "bec1a4350182e3fe5839a7d40186bedb",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 707438,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*30:01~C*17:01~B*42:01~DRB3*01:01~DRB1*03:02~DQA1*04:01~DQB1*04:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.000000083199832,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.01381649348096243,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "CARHIS.freqs.gz",
+      "population_code": "CARHIS",
+      "bytes": 23982714,
+      "sha256": "c9594f86d87965cf10e6b7b6550219b49f18144a6ee8e4f665083c78f57d8804",
+      "md5": "d59643918f8b97bdbe570ad9ce9c2931",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 1114953,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*29:02~C*16:01~B*44:03~DRB4*01:01~DRB1*07:01~DQA1*02:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000001701265633,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.020415793433241458,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "CARIBI.freqs.gz",
+      "population_code": "CARIBI",
+      "bytes": 4958892,
+      "sha256": "5ab86a0afbc54a9282ce851e12008084b932874704b76b09053911e2327c65d2",
+      "md5": "c29f3dd33b53e8ef3f398db6a11ee7df",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 243677,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*29:02~C*16:01~B*44:03~DRB4*01:01~DRB1*07:01~DQA1*02:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000000469868242,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.01634980452391959,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "CAU.freqs.gz",
+      "population_code": "CAU",
+      "bytes": 109660739,
+      "sha256": "65f9eff753018d91f49c4c0288661f1201754c292a778cf5739e3b1e5b6fca23",
+      "md5": "e7513213fcfc1a36f31b7a8e544e0618",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 5335943,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.000000065556055,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.02431076887296633,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "EURCAU.freqs.gz",
+      "population_code": "EURCAU",
+      "bytes": 80081588,
+      "sha256": "5a5fca41c4fa2b543ce004c9ba6d2003c948aa7944734066ded37a8d9c40f57c",
+      "md5": "6eb1481b0cf9bd71074eeba99da51c18",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 4188436,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000001233234186,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.026253280965459636,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "FILII.freqs.gz",
+      "population_code": "FILII",
+      "bytes": 9721481,
+      "sha256": "a9112ed0250ce4c0b40a3425eeabae06a2931a60279295470cb200a7e47aebf8",
+      "md5": "0b6a32a9e97643e0f05197a112923487",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 511543,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*24:02~C*07:02~B*38:02~DRB5*01:01~DRB1*15:02~DQA1*01:02~DQB1*05:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.0000001714533993,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.031290594843360546,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "HAWI.freqs.gz",
+      "population_code": "HAWI",
+      "bytes": 2854471,
+      "sha256": "83a12b0a2f3f7b1a9380d6134696904e337cd65a9704d2c5196ac9fdbc122bfd",
+      "md5": "2b898603cee201adc98f0c8eba2278cb",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 145502,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*02:01~C*03:04~B*40:01~DRB4*01:01~DRB1*09:01~DQA1*03:01~DQB1*03:03~DPA1*02:02~DPB1*05:01",
+      "freq_sum": 1.0000000007044008,
+      "freq_min": 2.802596928649634e-45,
+      "freq_max": 0.035500292656968795,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "HIS.freqs.gz",
+      "population_code": "HIS",
+      "bytes": 106847184,
+      "sha256": "8ca45c9af2165f95921cc6de05cbac531177e4af91099bfb9ea1157f69423a55",
+      "md5": "34982189a50680d6a0086df9a9961554",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 5368793,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*03:01~C*07:02~B*07:02~DRB5*01:01~DRB1*15:01~DQA1*01:02~DQB1*06:02~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000002427278338,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.00954820373735898,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "JAPI.freqs.gz",
+      "population_code": "JAPI",
+      "bytes": 3250198,
+      "sha256": "9b041bbf2c23ac5eb5e84089f435091f702e68c30889ab8a30e0837df0f970c3",
+      "md5": "edd36bdab4dca2623e4cdca339445073",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 152963,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*24:02~C*12:02~B*52:01~DRB5*01:02~DRB1*15:02~DQA1*01:03~DQB1*06:01~DPA1*02:01~DPB1*09:01",
+      "freq_sum": 1.0000000572126198,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.05653604595500429,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "KORI.freqs.gz",
+      "population_code": "KORI",
+      "bytes": 9746083,
+      "sha256": "7dbfa985afc095142a03a2ca66849c5825a93a5373c77f1f6fe21658b9aa4a3b",
+      "md5": "3ff107ef1c86cf6f4528ea3948f53093",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 460461,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*33:03~C*14:03~B*44:03~DRB3*03:01~DRB1*13:02~DQA1*01:02~DQB1*06:04~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000001662274558,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.026315902236947186,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "MENAFC.freqs.gz",
+      "population_code": "MENAFC",
+      "bytes": 28455797,
+      "sha256": "be82394de33471a97b1c688f1ecbb67efaa12e8c50a34ed6f3240a22c5ca1e15",
+      "md5": "1f38aaa8796a11a93c64f06a8d439030",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 1436144,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000001001645213,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.009882037357424605,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "MSWHIS.freqs.gz",
+      "population_code": "MSWHIS",
+      "bytes": 52013919,
+      "sha256": "b300ff056c6f8c8815c3f69ebce722379563439423adb7b1d434ea160ade6595",
+      "md5": "01c01aa1b93e2b7d9c22267ae7b93ebe",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 2695472,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*03:01~C*07:02~B*07:02~DRB5*01:01~DRB1*15:01~DQA1*01:02~DQB1*06:02~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000002846965483,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.010394716219219002,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "NAM.freqs.gz",
+      "population_code": "NAM",
+      "bytes": 22316554,
+      "sha256": "4b2b6e10a8e76602c0a8aa6df93744cc6291128bc8e96875c8aa2688d51d347a",
+      "md5": "6330dd6184daab0e376e10e959ac5ed1",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 1121147,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*01:01~C*07:01~B*08:01~DRB3*01:01~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000001778300502,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.01731745693791041,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "NCHI.freqs.gz",
+      "population_code": "NCHI",
+      "bytes": 22458748,
+      "sha256": "f032502aa4a826a02d9eb73bb5d34e28bfdae46eeff6573ed714ac9fbf702c46",
+      "md5": "d7b80b179b20001880e6455a8366f130",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 1173785,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*02:07~C*01:02~B*46:01~DRB4*01:01~DRB1*09:01~DQA1*03:01~DQB1*03:03~DPA1*02:02~DPB1*05:01",
+      "freq_sum": 1.0000002483984942,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.026059238248479624,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "SCAHIS.freqs.gz",
+      "population_code": "SCAHIS",
+      "bytes": 46856283,
+      "sha256": "0743fe271f0d0cde652f66863de74427982c1b363cff023a43e92f69d70437d9",
+      "md5": "92339fdbeda9bc1ba359587bd509d6e9",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 2363773,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*03:01~C*07:02~B*07:02~DRB5*01:01~DRB1*15:01~DQA1*01:02~DQB1*06:02~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.000000254219578,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.008197015584094322,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "SCAMB.freqs.gz",
+      "population_code": "SCAMB",
+      "bytes": 1633688,
+      "sha256": "8f628f50c3792796fdf4f0c09b520794c90d6e69c33a51f8fb1276840af55932",
+      "md5": "199337783adbb227fd295172d037e713",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 80537,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*30:01~C*17:01~B*42:01~DRB3*01:01~DRB1*03:02~DQA1*04:01~DQB1*04:02~DPA1*02:02~DPB1*01:01",
+      "freq_sum": 1.000000021663731,
+      "freq_min": 7.006492321624085e-45,
+      "freq_max": 0.010016608573120218,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "SCSEAI.freqs.gz",
+      "population_code": "SCSEAI",
+      "bytes": 13670569,
+      "sha256": "8f0527118f83e0b1b5bda039f77e2a05a1437642b3f2176a72c7ce8f16ed688a",
+      "md5": "df76059a3b3fc649f744151d6a4f5550",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 703582,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*33:03~C*03:02~B*58:01~DRB3*02:02~DRB1*03:01~DQA1*05:01~DQB1*02:01~DPA1*01:03~DPB1*04:01",
+      "freq_sum": 1.0000000436082173,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.01392100522595643,
+      "nonpositive_or_nonfinite": 0
+    },
+    {
+      "file": "VIET.freqs.gz",
+      "population_code": "VIET",
+      "bytes": 9163313,
+      "sha256": "0e5fe61d5c82cde02f5ce6407ad2c536fcba80ba4df9d68ffcfed9ab81cf7b31",
+      "md5": "6fe6109ceb4963700d06b97339f22101",
+      "header": [
+        "Haplo",
+        "Count",
+        "Freq"
+      ],
+      "records": 456732,
+      "positions_per_haplotype": 9,
+      "example_haplotype": "A*11:01~C*08:01~B*15:02~DRB3*03:01~DRB1*12:02~DQA1*06:01~DQB1*03:01~DPA1*02:02~DPB1*05:01",
+      "freq_sum": 1.0000000949422603,
+      "freq_min": 1.401298464324817e-45,
+      "freq_max": 0.02829601759348912,
+      "nonpositive_or_nonfinite": 0
+    }
+  ]
+}

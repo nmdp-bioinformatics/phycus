@@ -118,3 +118,16 @@ Not yet verified: the token's scopes (whether it includes `deposit:write` and `d
 Sandbox (`https://sandbox.zenodo.org/api`), read-only check, 2026-12-14: `/deposit/depositions`, `/user/records` and `/user/communities` all return 200. The account has no depositions, records or communities. The sandbox has no `sip` community, so community submission can only be tested there if a sandbox community is created by hand. Write scopes are still untested until the first sandbox draft.
 
 Sandbox community for pipeline testing: slug `sip-sandbox`, UUID `d7fc3e77-96c8-42f5-8398-a2b51ba52165`, created 2026-12-14 from the user's account, which is listed as a member. Policies match production (`record_submission_policy: open`, `review_policy: closed`, `member_policy: closed`). `GET /communities/sip-sandbox/requests` returns 403 even for the account that created the community, so the same 403 on production `sip` does not show a missing curator role. The curation endpoints (requests and review actions) must be tested on the sandbox before the pipeline relies on them. The title contains a typo ("Polymorpism").
+
+## Zenodo pipeline findings (Milestone 4, sandbox, 2026-12-14)
+
+Tested the whole workflow on sandbox.zenodo.org with synthetic files and the community `sip-sandbox` (record 660877, safe to ignore). Production Zenodo was not touched.
+
+- Through the deposit API, publishing is immediate. The record is public and has a DOI as soon as the draft is published. The `community-inclusion` request stays `submitted` until a curator accepts it. The web form behaves differently. So approval has to gate `publish`, and a release is only complete once the request is accepted and the record lists the community.
+- The API can list inclusion requests (`GET /requests`) and accept them (`POST /requests/{id}/actions/accept`) for an account with the right community role. Whether the production `sip` role allows this is untested. If the API refuses, accept in the community Requests page.
+- Server-side MD5 on upload matches local MD5. Anonymous downloads of the published files match the SHA-256 and MD5 in the manifest. File URLs are `https://<host>/api/records/<record id>/files/<name>/content`, and the record id belongs to one version.
+- The sandbox reserves a `10.5281` DOI but mints `10.5072`. The tool records the difference. On production they should match.
+- Default limits are 100 files and 50 GB per record. The planned release is about 31 files and about 0.86 GB.
+- Tool: `hfx-zenodo` (hfx-tools PR #11), docs in `docs/zenodo-publishing.md`.
+
+Still to do before a production release: README and data dictionary files for the record, the `Count` column decision, creators and ORCIDs, new record versus new version of 17966993, and your approval of the reviewed fingerprint.

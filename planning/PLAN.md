@@ -51,7 +51,7 @@ None of the three is the untrimmed gzipped CSV set. They are trimmed or spreadsh
 
 ## Metadata needing human confirmation
 
-- Release license for the untrimmed data. Existing records use CC BY-NC-ND 4.0, but it must not be assumed. The existing bundles carry an NMDP ownership statement.
+- ~~Release license for the untrimmed data~~ Confirmed by the user on 2026-12-14: CC BY-NC-ND 4.0 (SPDX `CC-BY-NC-ND-4.0`). The existing bundles carry an NMDP ownership statement, which still needs confirming for this release.
 - Whether `Count` (an estimated, fractional haplotype count) should be dropped from the HFX view, kept only in the original file, or described in the data dictionary.
 - Nomenclature version. Existing bundles say IPD-IMGT/HLA 3.57.0 but I have not verified this against study documentation.
 - Resolution: existing bundles use `g` for all loci. The paper says ARD-reduced via py-ard, so confirm `g` vs `ARD`-equivalent labelling.

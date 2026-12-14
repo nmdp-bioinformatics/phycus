@@ -80,7 +80,7 @@ Approval gates (not crossed yet): uploading real data, publishing a production Z
 
 Public API lookup found three candidate communities. The slug is configuration, not code.
 
-**Decision (user, 2026-12-14): use `immunomath`** (`https://zenodo.org/communities/immunomath/`, UUID `f1058f69-e615-48c0-bdf2-5351de6cedbd`). The user created it on 2026-12-14. Its title still has a typo ("Polymoriphism") and it has no description. The `sip` and `phycus` communities also exist and overlap in purpose.
+**Decision (user, 2026-12-14, supersedes the earlier `immunomath` choice): SIP is the sole community.** Name: Society for Immune Polymorphism. Slug `sip`. UUID `5e36a46f-682c-4a37-bef9-e8104c9be3c9`. URL https://zenodo.org/communities/sip. The `immunomath` and `phycus` communities are redundant and the user will remove them manually. No community is created or deleted programmatically. All NMDP frequency datasets are submitted to `sip`. PHYCUS stays an HFX-aware discovery and indexing service, independent of the Zenodo community structure. The community identifier remains a configuration value so other organizations can use their own.
 
 | Slug | UUID | Title | Type | Created (UTC) |
 |---|---|---|---|---|

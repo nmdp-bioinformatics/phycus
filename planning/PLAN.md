@@ -142,3 +142,9 @@ Still to do before a production release: README and data dictionary files for th
 6. Stop for the user's review before even the private draft upload. The user is the only reviewer for now.
 
 Files: `release-prep.nmdp-9loc.json` (release text and QC settings for `hfx-prepare-release`) and `zenodo-release.nmdp-9loc.json` (record metadata for `hfx-zenodo`). Neither contains credentials or local paths.
+
+## Production draft (2026-12-14, private, not published)
+
+With the user's approval, a private draft of the untrimmed release was created on production Zenodo and the 33 files were uploaded: deposition 25205224, reserved DOI 10.5281/zenodo.25205224, community `sip`. `hfx-zenodo review` reported that the draft matches the local release (checksums, sizes and metadata). The draft is `unsubmitted`: not public, no DOI minted. Publishing and community acceptance still need the user's separate approvals.
+
+The first upload attempt hit a fixed 60 s timeout on the 47 MB AAFA file, although Zenodo finished the upload. The tool now scales upload timeouts with file size (hfx-tools PR #11). If any file in the release directory changes, re-run `upload` and `review` and approve the new fingerprint. The release contact email was added to the README at the user's request.
